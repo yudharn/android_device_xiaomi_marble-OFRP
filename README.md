@@ -28,6 +28,5 @@ It was originally released in China as Redmi Note 12 Turbo, in March 2023.
 | Sensors     | Fingerprint (side-mounted), accelerometer, gyro, compass, proximity, light
 
 ## Device picture
-
 ![POCO F5](https://i02.appmifile.com/173_operator_sg/20/04/2023/27b9038f6166371bea81e9b5aad9a66a.png)
 
